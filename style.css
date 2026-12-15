@@ -61,6 +61,7 @@ header.site nav a:focus {
 }
 
 main { padding: 40px 0 24px; }
+main.wrap { padding: 40px 20px 24px; }
 
 h1 {
   color: var(--ink);
@@ -113,6 +114,24 @@ a { color: var(--acc-dark); }
 
 .card h3 { margin-top: 0; }
 
+.app-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.app-head h3 { margin: 0 0 2px; }
+.app-head .meta { margin: 0; }
+
+.app-icon {
+  width: 84px;
+  height: 84px;
+  flex: none;
+  border-radius: 22%;
+  box-shadow: 0 2px 8px rgba(43, 43, 43, 0.25);
+}
+
 .badge {
   display: inline-block;
   background: var(--acc);
@@ -146,3 +165,85 @@ footer.site a { margin-right: 16px; }
   h1 { font-size: 28px; }
   body { font-size: 16px; }
 }
+
+/* ---------- German SmartCards page ---------- */
+.wrap-wide { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+.hero { padding: 44px 0 0; text-align: center; overflow: hidden; }
+.hero h1 { font-size: 42px; margin: 12px auto 14px; max-width: 700px; }
+.hero .lead { margin: 0 auto 20px; max-width: 620px; }
+.hero-icon {
+  width: 96px; height: 96px; border-radius: 22%;
+  box-shadow: 0 3px 12px rgba(43, 43, 43, 0.28);
+}
+.closing .hero-icon { width: 72px; height: 72px; }
+
+.cta-row { display: flex; gap: 18px; justify-content: center; align-items: center; flex-wrap: wrap; margin-bottom: 6px; }
+.btn-soon { background: var(--ink); color: var(--bg); cursor: default; margin-top: 0; }
+.btn-link { font-weight: 600; }
+.hero .meta { margin: 8px 0 0; }
+
+.phones {
+  display: flex; justify-content: center; align-items: flex-end;
+  gap: 18px; margin-top: 34px; height: 520px; overflow: hidden;
+}
+.phone {
+  background: #1d1d1d; border-radius: 38px; padding: 8px;
+  box-shadow: 0 10px 28px rgba(43, 43, 43, 0.32);
+}
+.phone img { display: block; width: 100%; height: auto; border-radius: 30px; }
+.phones .phone.side { width: 220px; align-self: flex-end; transform: translateY(40px); }
+.phones .phone.center { width: 250px; transform: translateY(14px); }
+.phones .phone { flex: none; }
+
+.band { background: var(--card); padding: 44px 0; margin-top: 44px; }
+.hero + .band { margin-top: 0; }
+section { padding: 4px 0; }
+section > .wrap-wide > h2, section > .wrap > h2 { text-align: center; margin-top: 34px; }
+.band > .wrap-wide > h2 { margin-top: 0; }
+
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 22px; }
+.feature { background: var(--bg); border-radius: 12px; padding: 20px 20px 8px; }
+.feature h3 { margin-top: 0; }
+
+.steps { max-width: 640px; margin: 14px auto 0; padding-left: 26px; font-size: 18px; }
+.steps li { margin-bottom: 10px; }
+
+.gallery {
+  display: flex; gap: 22px; overflow-x: auto; padding: 30px 4px 18px;
+  scroll-snap-type: x mandatory; justify-content: center;
+}
+.shot { margin: 0; flex: none; width: 200px; text-align: center; scroll-snap-align: center; }
+.shot figcaption { font-size: 14px; margin-top: 12px; color: var(--body); }
+.shot .phone { border-radius: 30px; padding: 6px; }
+.shot .phone img { border-radius: 24px; }
+
+.levels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 22px; }
+.level { background: var(--bg); border-radius: 12px; padding: 20px; }
+.level h3 { margin: 0 0 6px; font-size: 21px; }
+.level-tag { margin: 0 0 2px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--acc-dark); }
+.center-note { text-align: center; margin: 22px 0 0; font-weight: 600; color: var(--ink); }
+
+.faq { border-bottom: 1px solid var(--line); padding: 14px 0; }
+.faq summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+.faq p { margin: 10px 0 0; }
+
+.closing { text-align: center; padding: 30px 0 10px; }
+.closing h2 { margin-top: 14px; }
+
+@media (max-width: 860px) {
+  .features, .levels { grid-template-columns: 1fr; }
+  .gallery { justify-content: flex-start; }
+}
+
+@media (max-width: 620px) {
+  .hero h1 { font-size: 30px; }
+  .phones { gap: 10px; height: 300px; margin-top: 22px; }
+  .phones .phone.side { width: 31%; transform: translateY(28px); }
+  .phones .phone.center { width: 37%; transform: translateY(10px); }
+  .phone { border-radius: 22px; padding: 5px; }
+  .phone img { border-radius: 17px; }
+}
+
+.card h3 a.plain { color: var(--ink); text-decoration: none; }
+.card h3 a.plain:hover { text-decoration: underline; }
