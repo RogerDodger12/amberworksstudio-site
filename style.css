@@ -270,13 +270,13 @@ section > .wrap-wide > h2, section > .wrap > h2 { text-align: center; margin-top
   background: radial-gradient(ellipse at 50% 30%, #17171a 0%, #08080a 55%, #000 100%);
   color: #E9E4DC;
   text-align: center;
-  padding: 26px 0 46px;
+  padding: 10px 0 34px;
   border-bottom: 1px solid rgba(240, 144, 26, 0.35);
   box-shadow: 0 1px 24px rgba(240, 144, 26, 0.14);
 }
-.brand-hero .hero-logo { mix-blend-mode: screen; display: block; width: 100%; max-width: 600px; height: auto; margin: 0 auto 6px; }
+.brand-hero .hero-logo { mix-blend-mode: screen; display: block; width: 100%; max-width: 780px; height: auto; margin: 0 auto 0; }
 .brand-hero h1 { color: #FFF4E6; max-width: 640px; margin: 0 auto 14px; }
-.brand-hero .lead { margin: 0 auto 22px; color: #C9C2B8; }
+.brand-hero .lead { margin: 0 auto 0; color: #C9C2B8; }
 footer.site .foot-brand { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
 footer.site .foot-brand img { display: block; }
 @media (max-width: 520px) {
