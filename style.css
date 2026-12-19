@@ -9,7 +9,7 @@
   --ink: #2B2B2B;
   --body: #46444A;
   --acc: #F0901A;
-  --acc-dark: #A35200;
+  --acc-dark: #8F4700;
   --on-acc: #1F1200;
   --card: #E7E5E1;
   --line: #D5D2CC;
@@ -336,3 +336,10 @@ header.site nav a { font-weight: 500; }
 .brand-hero .lead { max-width: 600px; text-wrap: balance; font-family: var(--head); font-weight: 300; color: #B4B6BE; font-size: 16px; line-height: 1.65; }
 @media (max-width: 900px) { .brand-hero h1 { font-size: 28px; } }
 @media (max-width: 520px) { .brand-hero h1 { font-size: 23px; } .brand-hero .lead { font-size: 15px; } }
+
+/* ---------- Keyboard focus + high-contrast fallback ---------- */
+a:focus-visible, summary:focus-visible, .btn:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; border-radius: 4px; }
+@media (forced-colors: active) {
+  .brand-hero h1, .brand-hero h1 .amb { background: none; -webkit-text-fill-color: currentColor; color: CanvasText; }
+}
+.card > h2:first-child { font-size: 18px; margin-top: 0; }
