@@ -98,7 +98,7 @@ a { color: var(--acc-dark); }
 
 .lead {
   font-size: 19px;
-  max-width: 600px;
+  max-width: 680px;
 }
 
 .btn {
@@ -333,6 +333,6 @@ header.site nav a { font-weight: 500; }
   background: linear-gradient(180deg, #FAFAFC 0%, #B9BAC2 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
 }
 .brand-hero h1 .amb { background: linear-gradient(90deg, #F0901A, #FDB129); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-.brand-hero .lead { font-family: var(--head); font-weight: 300; color: #B4B6BE; font-size: 16px; line-height: 1.65; }
+.brand-hero .lead { max-width: 600px; text-wrap: balance; font-family: var(--head); font-weight: 300; color: #B4B6BE; font-size: 16px; line-height: 1.65; }
 @media (max-width: 900px) { .brand-hero h1 { font-size: 28px; } }
 @media (max-width: 520px) { .brand-hero h1 { font-size: 23px; } .brand-hero .lead { font-size: 15px; } }
