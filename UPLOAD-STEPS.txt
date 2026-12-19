@@ -1,0 +1,36 @@
+AMBERWORKS STUDIO - WEBSITE UPDATE (light + dark, new logo, new fonts)
+=====================================================================
+Upload everything in this folder to the ROOT of your amberworksstudio.com GitHub repo
+(the same folder as index.html). Keep the "fonts" folder as a folder.
+
+WHAT CHANGED
+  - New logo in the header on all 9 pages; black hero banner on the home page
+  - Fonts: Sora (headings) + Inter (body), saved as files on your own site (nothing loads from Google)
+  - "By Amberworks Studio" line above the headline on the 6 app pages
+  - Light mode (neutral stone) and dark mode. The site follows each visitor's phone/computer setting automatically.
+  - Amber buttons and badges; new tab icon, iPhone home-screen icon, and link-preview image
+  - NO scripts on any page (still true to what you told Trend Micro)
+
+REPLACE these existing files (same names):
+  index.html, support.html, privacy.html
+  german-smartcards.html, spanish-smartcards.html, cruzadas.html, wortkreuz.html, flag-fever.html, hunky-dory.html
+  style.css
+  favicon.ico, favicon-32.png, favicon-192.png, apple-touch-icon.png, icon-512.png
+
+ADD these new files:
+  logo-header.png, hero-brand.png, footer-mark.png, og-image.png
+  fonts/  (the whole folder: 6 small .woff2 files)
+
+STEPS (GitHub in a browser):
+  1. Open your site repo > Add file > Upload files.
+  2. Drag in all the files AND the fonts folder from this package. GitHub overwrites same-named files.
+  3. Commit changes. GitHub Pages rebuilds in 1-2 minutes.
+  4. Hard-refresh (Cmd+Shift+R). Tab icons can take longer; try a private window.
+
+QUICK CHECK AFTER UPLOAD:
+  - Home page: black banner with the AW symbol; headline in the new font
+  - Open any app page: "BY AMBERWORKS STUDIO" above the headline
+  - Switch your phone or computer to dark mode (or light) and reload: the site follows it
+  - If any text looks like a plain system font, the fonts folder did not upload. Re-upload it.
+
+LATER: a manual light/dark switch needs a small script. Hold off until Trend Micro has cleared the rating.

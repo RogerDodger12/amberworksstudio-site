@@ -1,19 +1,28 @@
+@font-face { font-family: 'Inter'; font-weight: 400; font-style: normal; font-display: swap; src: url('fonts/inter-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 500; font-style: normal; font-display: swap; src: url('fonts/inter-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 600; font-style: normal; font-display: swap; src: url('fonts/inter-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 700; font-style: normal; font-display: swap; src: url('fonts/inter-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Sora'; font-weight: 600; font-style: normal; font-display: swap; src: url('fonts/sora-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Sora'; font-weight: 700; font-style: normal; font-display: swap; src: url('fonts/sora-latin-700-normal.woff2') format('woff2'); }
+
 :root {
-  --bg: #F6EFE4;
+  color-scheme: light dark;
+  --bg: #F3F2F0;
   --ink: #2B2B2B;
-  --body: #4A4540;
-  --acc: #C4623A;
-  --acc-dark: #A24E2C;
-  --on-acc: #FFF9F3;
-  --card: #EADFCD;
-  --line: #D9CCB6;
+  --body: #46444A;
+  --acc: #F0901A;
+  --acc-dark: #A35200;
+  --on-acc: #1F1200;
+  --card: #E7E5E1;
+  --line: #D5D2CC;
+  --head: "Sora", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   background: var(--bg);
   color: var(--body);
   line-height: 1.65;
@@ -27,8 +36,10 @@ body {
 }
 
 header.site {
-  background: var(--ink);
+  background: #0B0B0C;
   color: var(--bg);
+  border-bottom: 1px solid rgba(240, 144, 26, 0.35);
+  box-shadow: 0 1px 18px rgba(240, 144, 26, 0.12);
 }
 
 header.site .wrap {
@@ -41,6 +52,7 @@ header.site .wrap {
   padding-bottom: 14px;
 }
 
+header.site .brand img { display: block; height: 44px; width: auto; }
 header.site .brand {
   font-weight: 600;
   font-size: 18px;
@@ -103,7 +115,7 @@ a { color: var(--acc-dark); }
 }
 
 .btn:hover,
-.btn:focus { background: var(--acc-dark); }
+.btn:focus { background: #FFA838; }
 
 .card {
   background: var(--card);
@@ -250,3 +262,68 @@ section > .wrap-wide > h2, section > .wrap > h2 { text-align: center; margin-top
 
 .card h3 a.plain { color: var(--ink); text-decoration: none; }
 .card h3 a.plain:hover { text-decoration: underline; }
+
+/* ---------- Amberworks brand refresh ---------- */
+.btn { box-shadow: 0 2px 14px rgba(240, 144, 26, 0.28); }
+.btn-soon { box-shadow: none; }
+.brand-hero {
+  background: radial-gradient(ellipse at 50% 30%, #17171a 0%, #08080a 55%, #000 100%);
+  color: #E9E4DC;
+  text-align: center;
+  padding: 26px 0 46px;
+  border-bottom: 1px solid rgba(240, 144, 26, 0.35);
+  box-shadow: 0 1px 24px rgba(240, 144, 26, 0.14);
+}
+.brand-hero .hero-logo { mix-blend-mode: screen; display: block; width: 100%; max-width: 600px; height: auto; margin: 0 auto 6px; }
+.brand-hero h1 { color: #FFF4E6; max-width: 640px; margin: 0 auto 14px; }
+.brand-hero .lead { margin: 0 auto 22px; color: #C9C2B8; }
+footer.site .foot-brand { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
+footer.site .foot-brand img { display: block; }
+@media (max-width: 520px) {
+  header.site .brand img { height: 38px; }
+  .brand-hero { padding: 14px 0 34px; }
+}
+
+/* ---------- Typography: Sora headings, Inter body ---------- */
+h1, h2, h3, .btn, .badge, header.site .brand, .level-tag, .faq summary, .center-note { font-family: var(--head); }
+h1 { font-weight: 600; letter-spacing: -0.02em; font-size: 32px; line-height: 1.2; }
+h2 { font-weight: 600; letter-spacing: -0.015em; font-size: 22px; }
+h3 { font-weight: 600; font-size: 17px; }
+.hero h1 { font-size: 36px; }
+.brand-hero h1 { font-size: 34px; }
+.btn { font-weight: 600; font-size: 14.5px; letter-spacing: 0; }
+.badge { font-weight: 600; font-size: 12px; }
+.level h3 { font-size: 20px; }
+.faq summary { font-weight: 600; font-size: 16px; }
+header.site nav a { font-weight: 500; }
+.by {
+  display: flex; justify-content: center; align-items: center; gap: 8px;
+  margin: 16px 0 0; font-size: 12px; font-weight: 600; letter-spacing: 0.16em;
+  text-transform: uppercase; color: #8A5A1F; line-height: 1;
+}
+.by img { display: block; height: 13px; width: auto; }
+.by + h1 { margin-top: 12px; }
+@media (max-width: 520px) { h1 { font-size: 26px; } .hero h1 { font-size: 28px; } .brand-hero h1 { font-size: 26px; } }
+@media (max-width: 620px) { .hero h1 { font-size: 28px; } }
+
+/* ---------- Light and dark: follows the visitor's device setting (no script) ---------- */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0D0D0F;
+    --ink: #F4EFE7;
+    --body: #BDB6AB;
+    --card: #18181B;
+    --line: #2B2B30;
+    --acc-dark: #F5A33A;
+    --on-acc: #1F1200;
+  }
+  body { background: var(--bg); color: var(--body); }
+  header.site .brand, header.site nav a { color: #F6EFE4; }
+  .by { color: #E8A33C; }
+  .btn-soon { background: #F4EFE7; color: #0D0D0F; }
+  .btn { box-shadow: none; }
+  .brand-hero { box-shadow: 0 1px 24px rgba(240, 144, 26, 0.14); }
+  .app-icon, .hero-icon { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12), 0 2px 10px rgba(0, 0, 0, 0.6); }
+  .phone { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14), 0 10px 28px rgba(0, 0, 0, 0.6); }
+  footer.site { border-top-color: var(--line); }
+}
