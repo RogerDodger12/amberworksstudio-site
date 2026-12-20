@@ -420,3 +420,12 @@ footer.site { border-top-color: var(--divider); }
 @media (max-width: 520px) {
   .band { background: linear-gradient(180deg, var(--bg) 0, var(--band) 44px, var(--band) calc(100% - 44px), var(--bg) 100%); }
 }
+
+/* ---------- v16: two-column app cards on wide screens ---------- */
+.app-grid .card { margin: 16px 0; }
+@media (min-width: 1040px) {
+  .app-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 0 -140px; }
+  .app-grid .card { margin: 0; display: flex; flex-direction: column; }
+  .app-grid .card > p:last-child { margin: auto 0 0; padding-top: 6px; }
+  #apps { text-align: center; }
+}
