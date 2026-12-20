@@ -429,3 +429,26 @@ footer.site { border-top-color: var(--divider); }
   .app-grid .card > p:last-child { margin: auto 0 0; padding-top: 6px; }
   #apps { text-align: center; }
 }
+
+/* ---------- v17: amber divider above About/Contact, matching short footer line ---------- */
+.sec-rule, footer.site::before {
+  content: ""; display: block; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(143, 71, 0, 0.65) 15%, rgba(143, 71, 0, 0.65) 85%, transparent);
+}
+.sec-rule { margin: 28px 0 8px; }
+footer.site { border-top: 0; padding-top: 0; }
+footer.site::before { width: min(720px, calc(100% - 40px)); margin: 0 auto 22px; }
+@media (prefers-color-scheme: dark) {
+  .sec-rule, footer.site::before { background: linear-gradient(90deg, transparent, rgba(240, 144, 26, 0.85) 15%, rgba(240, 144, 26, 0.85) 85%, transparent); }
+}
+@media (min-width: 1040px) {
+  .sec-rule { margin-left: -140px; margin-right: -140px; }
+  footer.site::before { width: min(1000px, calc(100% - 40px)); }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 0 -140px; }
+  .about-grid > div { padding: 0 22px; }
+}
+
+/* ---------- v18: centered footer on every page ---------- */
+footer.site .wrap { text-align: center; }
+footer.site a { margin: 0 9px; }
+footer.site .foot-brand { justify-content: center; }
