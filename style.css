@@ -396,3 +396,13 @@ a:focus-visible, summary:focus-visible, .btn:focus-visible { outline: 2px solid 
 @media (forced-colors: active) {
   .intro h1, .intro h1 .amb { background: none; -webkit-text-fill-color: currentColor; color: CanvasText; }
 }
+
+/* ---------- v13: tighter gap under the intro, mobile nav aligned with logo ---------- */
+.intro + main.wrap { padding-top: 16px; }
+header.site nav a:first-child { margin-left: 0; }
+
+/* ---------- v14: phone screenshots fade out at the bottom ---------- */
+.phones {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 74%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 74%, transparent 100%);
+}
