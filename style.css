@@ -345,3 +345,16 @@ a:focus-visible, summary:focus-visible, .btn:focus-visible { outline: 2px solid 
   .brand-hero h1, .brand-hero h1 .amb { background: none; -webkit-text-fill-color: currentColor; color: CanvasText; }
 }
 .card > h2:first-child { font-size: 18px; margin-top: 0; }
+
+/* ---------- Coming-soon status pill ---------- */
+.btn-soon {
+  display: inline-flex; align-items: center; gap: 9px;
+  background: transparent; border: 1px solid var(--acc-dark); color: var(--acc-dark);
+  font-weight: 500; font-size: 14px; padding: 11px 20px; border-radius: 999px;
+  box-shadow: none; cursor: default;
+}
+.btn-soon::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; flex: none; }
+.btn-soon:hover, .btn-soon:focus { background: transparent; }
+@media (prefers-color-scheme: dark) {
+  .btn-soon { background: transparent; border-color: #F0901A; color: #FDB129; }
+}
