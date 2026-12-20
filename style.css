@@ -406,3 +406,17 @@ header.site nav a:first-child { margin-left: 0; }
   -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 74%, transparent 100%);
   mask-image: linear-gradient(to bottom, #000 0%, #000 74%, transparent 100%);
 }
+
+/* ---------- v15: soft section blends, raised cards, amber dividers ---------- */
+:root { --band: var(--card); --divider: rgba(143, 71, 0, 0.30); }
+.band { background: linear-gradient(180deg, var(--bg) 0, var(--band) 70px, var(--band) calc(100% - 70px), var(--bg) 100%); }
+.faq { border-bottom-color: var(--divider); }
+footer.site { border-top-color: var(--divider); }
+@media (prefers-color-scheme: dark) {
+  :root { --band: #151518; --divider: rgba(240, 144, 26, 0.30); }
+  .feature, .level { background: #1C1C20; border: 1px solid rgba(255, 255, 255, 0.05); }
+  footer.site { border-top-color: rgba(240, 144, 26, 0.40); }
+}
+@media (max-width: 520px) {
+  .band { background: linear-gradient(180deg, var(--bg) 0, var(--band) 44px, var(--band) calc(100% - 44px), var(--bg) 100%); }
+}
