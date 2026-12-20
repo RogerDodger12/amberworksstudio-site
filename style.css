@@ -378,3 +378,21 @@ a:focus-visible, summary:focus-visible, .btn:focus-visible { outline: 2px solid 
   .btn-outline:hover, .btn-outline:focus { background: rgba(240, 144, 26, 0.14); }
   .faq summary::marker { color: #FDB129; }
 }
+
+/* ---------- v12: headline + intro below the hero banner ---------- */
+.brand-hero{padding-bottom:26px}
+.intro{text-align:center;padding-top:44px;padding-bottom:0}
+.intro h1{max-width:700px;margin:0 auto 14px;font-weight:400;font-size:31px;line-height:1.25;text-wrap:balance;color:var(--ink);background:none;-webkit-text-fill-color:currentColor}
+.intro h1 .amb{background:none;-webkit-text-fill-color:currentColor;color:#B85F00}
+.intro .lead{max-width:600px;margin:0 auto;text-wrap:balance;font-family:var(--head);font-weight:300;font-size:16px;line-height:1.65;color:var(--body)}
+.intro-card{padding:30px 24px;margin:0 auto}
+@media (prefers-color-scheme:dark){
+ .intro h1{background:linear-gradient(180deg,#FAFAFC,#B9BAC2);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+ .intro h1 .amb{background:linear-gradient(90deg,#F0901A,#FDB129);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+ .intro .lead{color:#B4B6BE}
+}
+@media (max-width:900px){.intro h1{font-size:28px}}
+@media (max-width:520px){.intro h1{font-size:23px}.intro{padding-top:30px}}
+@media (forced-colors: active) {
+  .intro h1, .intro h1 .amb { background: none; -webkit-text-fill-color: currentColor; color: CanvasText; }
+}
