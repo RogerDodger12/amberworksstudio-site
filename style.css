@@ -459,3 +459,15 @@ footer.site .foot-brand { justify-content: center; }
 @media (min-width: 1040px) {
   .about-grid > div { padding: 0 0 0 22px; }
 }
+
+/* ---------- v20: matching CTA styles on app pages ---------- */
+.btn-link { font-size: 14px; font-weight: 500; text-underline-offset: 4px; }
+.closing .btn {
+  background: transparent; border: 1px solid var(--acc-dark); color: var(--acc-dark);
+  border-radius: 999px; font-size: 14px; font-weight: 500; padding: 11px 24px; box-shadow: none;
+}
+.closing .btn:hover, .closing .btn:focus { background: rgba(240, 144, 26, 0.12); }
+@media (prefers-color-scheme: dark) {
+  .closing .btn { border-color: #F0901A; color: #FDB129; background: transparent; }
+  .closing .btn:hover, .closing .btn:focus { background: rgba(240, 144, 26, 0.14); }
+}
