@@ -358,3 +358,23 @@ a:focus-visible, summary:focus-visible, .btn:focus-visible { outline: 2px solid 
 @media (prefers-color-scheme: dark) {
   .btn-soon { background: transparent; border-color: #F0901A; color: #FDB129; }
 }
+
+/* ---------- v11: outline badges, outline card buttons, amber FAQ markers ---------- */
+.badge {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: transparent; border: 1px solid var(--acc-dark); color: var(--acc-dark);
+  font-weight: 500; font-size: 12px; padding: 3px 11px; border-radius: 999px;
+}
+.badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; flex: none; }
+.btn-outline {
+  background: transparent; border: 1px solid var(--acc-dark); color: var(--acc-dark);
+  padding: 11px 20px; box-shadow: none;
+}
+.btn-outline:hover, .btn-outline:focus { background: rgba(240, 144, 26, 0.12); }
+.faq summary::marker { color: var(--acc-dark); }
+@media (prefers-color-scheme: dark) {
+  .badge { border-color: #F0901A; color: #FDB129; background: transparent; }
+  .btn-outline { border-color: #F0901A; color: #FDB129; background: transparent; }
+  .btn-outline:hover, .btn-outline:focus { background: rgba(240, 144, 26, 0.14); }
+  .faq summary::marker { color: #FDB129; }
+}
