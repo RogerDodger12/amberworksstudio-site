@@ -452,3 +452,10 @@ footer.site::before { width: min(720px, calc(100% - 40px)); margin: 0 auto 22px;
 footer.site .wrap { text-align: center; }
 footer.site a { margin: 0 9px; }
 footer.site .foot-brand { justify-content: center; }
+
+/* ---------- v19: smaller About / Contact text ---------- */
+.about-grid h2 { font-size: 19px; margin-top: 28px; }
+.about-grid p { font-size: 15px; line-height: 1.7; }
+@media (min-width: 1040px) {
+  .about-grid > div { padding: 0 0 0 22px; }
+}
